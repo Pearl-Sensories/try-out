@@ -3,6 +3,7 @@ import { IoPerson } from "react-icons/io5";
 import { HiShoppingBag } from "react-icons/hi";
 import { IoMdClose } from "react-icons/io"; 
 import { IoCloseCircleOutline } from "react-icons/io5";
+import { Link } from "react-router";
 
 function Home() {
   const [isCartOpen, setIsCartOpen] = useState(false);
@@ -38,7 +39,7 @@ function Home() {
         </h1>
 
         <ul className="flex gap-5 items-center mt-10 text-xl">
-          <li>SHOP ALL</li>
+         <Link to= "/shop"> <li>SHOP ALL</li> </Link>
           <li>MAKEUP</li>
           <li>SKIN CARE</li>
           <li>HAIR CARE</li>
